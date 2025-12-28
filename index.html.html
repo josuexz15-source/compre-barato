@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔥 Grupo VIP de Ofertas - Entre Grátis</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            max-width: 480px;
+            width: 100%;
+            padding: 35px 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            text-align: center;
+            animation: slideUp 0.5s ease-out;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Contador de vagas */
+        .vagas-counter {
+            background: linear-gradient(135deg, #7c2d12 0%, #991b1b 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border: 3px solid #fbbf24;
+        }
+        
+        .vagas-label {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .vagas-number {
+            font-size: 64px;
+            font-weight: 900;
+            line-height: 1;
+            color: #fbbf24;
+            text-shadow: 0 0 20px rgba(251, 191, 36, 0.6);
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+        
+        .vagas-text {
+            font-size: 15px;
+            font-weight: 800;
+            margin-top: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        h1 {
+            color: #1f2937;
+            font-size: 26px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        
+        .highlight {
+            color: #dc2626;
+            font-size: 30px;
+            display: block;
+            margin-top: 5px;
+        }
+        
+        .subtitle {
+            color: #4b5563;
+            font-size: 16px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+        
+        /* BOTÃO PRINCIPAL - PRIMEIRA DOBRA */
+        .cta-button {
+            background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+            color: white;
+            border: none;
+            padding: 22px 40px;
+            font-size: 20px;
+            font-weight: 900;
+            border-radius: 50px;
+            cursor: pointer;
+            width: 100%;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 30px rgba(22, 163, 74, 0.5);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: buttonPulse 2s infinite;
+        }
+        
+        @keyframes buttonPulse {
+            0%, 100% { 
+                transform: scale(1);
+                box-shadow: 0 10px 30px rgba(22, 163, 74, 0.5);
+            }
+            50% { 
+                transform: scale(1.03);
+                box-shadow: 0 15px 40px rgba(22, 163, 74, 0.6);
+            }
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(22, 163, 74, 0.6);
+        }
+        
+        .cta-button:active {
+            transform: scale(0.98);
+        }
+        
+        .whatsapp-icon {
+            font-size: 26px;
+            margin-right: 8px;
+            vertical-align: middle;
+        }
+        
+        /* Prova social simples */
+        .social-proof {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            color: #78350f;
+            font-weight: 700;
+            font-size: 15px;
+        }
+        
+        .social-number {
+            font-size: 24px;
+            color: #dc2626;
+        }
+        
+        /* Benefícios simples */
+        .benefits {
+            text-align: left;
+            margin-bottom: 25px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: #1f2937;
+            font-size: 15px;
+            font-weight: 600;
+        }
+        
+        .benefit-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .benefit-icon {
+            font-size: 20px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+        
+        /* Alerta de urgência simples */
+        .urgency-alert {
+            background: linear-gradient(90deg, #dc2626, #f59e0b);
+            background-size: 200% 100%;
+            animation: gradientMove 2s linear infinite;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 200% 50%; }
+        }
+        
+        /* Alerta flutuante quando vaga diminui */
+        .filling-alert {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(-100px);
+            background: #dc2626;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 13px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.5s ease;
+            z-index: 1000;
+            white-space: nowrap;
+        }
+        
+        .filling-alert.show {
+            transform: translateX(-50%) translateY(0);
+        }
+        
+        .guarantee {
+            color: #6b7280;
+            font-size: 13px;
+            margin-top: 15px;
+        }
+        
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 23px;
+            }
+            
+            .highlight {
+                font-size: 27px;
+            }
+            
+            .vagas-number {
+                font-size: 56px;
+            }
+            
+            .cta-button {
+                font-size: 18px;
+                padding: 20px 30px;
+            }
+            
+            .filling-alert {
+                font-size: 12px;
+                padding: 10px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Alerta flutuante -->
+    <div class="filling-alert" id="fillingAlert">
+        🔴 Alguém acabou de entrar! Restam <span id="alertVagas">18</span> vagas
+    </div>
+    
+    <div class="container">
+        
+        <!-- CONTADOR DE VAGAS -->
+        <div class="vagas-counter">
+            <div class="vagas-label">⚠️ VAGAS RESTANTES</div>
+            <div class="vagas-number" id="vagasNumber">18</div>
+            <div class="vagas-text">Corra antes que acabe!</div>
+        </div>
+        
+        <h1>
+            Grupo VIP de Ofertas
+            <span class="highlight">Compre BARATO Todo Dia! 🔥</span>
+        </h1>
+        
+        <p class="subtitle">
+            Entre GRÁTIS e receba ofertas com até <strong>90% de desconto</strong> direto no seu WhatsApp!
+        </p>
+        
+        <!-- BOTÃO PRINCIPAL - PRIMEIRA DOBRA -->
+        <button class="cta-button" onclick="redirectToWhatsApp()">
+            <span class="whatsapp-icon">📱</span>
+            ENTRAR NO GRUPO GRÁTIS
+        </button>
+        
+        <div class="urgency-alert">
+            🚨 SÓ <span id="vagasText">18</span> VAGAS DISPONÍVEIS! 🚨
+        </div>
+        
+        <div class="social-proof">
+            👥 Mais de <span class="social-number">15.000 pessoas</span> já estão economizando no grupo!
+        </div>
+        
+        <div class="benefits">
+            <div class="benefit-item">
+                <span class="benefit-icon">🔥</span>
+                <span>Ofertas diárias com preços muito baixos</span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">💰</span>
+                <span>Descontos de até 90% em produtos selecionados</span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">⚡</span>
+                <span>Avisos em primeira mão antes de esgotar</span>
+            </div>
+            <div class="benefit-item">
+                <span class="benefit-icon">✅</span>
+                <span>100% gratuito para sempre</span>
+            </div>
+        </div>
+        
+        <div class="guarantee">
+            🔒 Entrada gratuita • Sem spam • Sair quando quiser
+        </div>
+    </div>
+    
+    <script>
+        // SUBSTITUA ESTE LINK PELO SEU LINK DO GRUPO DO WHATSAPP
+        const WHATSAPP_GROUP_LINK = 'https://chat.whatsapp.com/KdgrGee489wLSrE3cqs84c';
+        
+        // Configurações
+        let vagas = 18;
+        const VAGAS_MIN = 3;
+        
+        // Elementos
+        const vagasNumber = document.getElementById('vagasNumber');
+        const vagasText = document.getElementById('vagasText');
+        const alertVagas = document.getElementById('alertVagas');
+        const fillingAlert = document.getElementById('fillingAlert');
+        
+        // Redirecionar para WhatsApp
+        function redirectToWhatsApp() {
+            const button = document.querySelector('.cta-button');
+            button.innerHTML = '<span>⏳ REDIRECIONANDO...</span>';
+            button.style.background = 'linear-gradient(135deg, #7c2d12 0%, #991b1b 100%)';
+            
+            setTimeout(() => {
+                window.location.href = WHATSAPP_GROUP_LINK;
+            }, 600);
+        }
+        
+        // Atualizar contador de vagas
+        function updateVagas() {
+            if (vagas > VAGAS_MIN) {
+                vagas--;
+                vagasNumber.textContent = vagas;
+                vagasText.textContent = vagas;
+                alertVagas.textContent = vagas;
+                
+                // Animar número
+                vagasNumber.style.transform = 'scale(1.2)';
+                setTimeout(() => {
+                    vagasNumber.style.transform = 'scale(1)';
+                }, 300);
+                
+                // Mostrar alerta
+                showAlert();
+            }
+        }
+        
+        // Mostrar alerta flutuante
+        function showAlert() {
+            fillingAlert.classList.add('show');
+            setTimeout(() => {
+                fillingAlert.classList.remove('show');
+            }, 3000);
+        }
+        
+        // Diminuir vagas a cada 10-18 segundos
+        setInterval(() => {
+            updateVagas();
+        }, Math.random() * 8000 + 10000);
+        
+        // Mostrar primeiro alerta após 4 segundos
+        setTimeout(showAlert, 4000);
+    </script>
+</body>
+</html>
